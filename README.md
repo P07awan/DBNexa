@@ -8,7 +8,7 @@
 Your Data. Your AI. Your Answers.</p>
 
 <p align="center">
-  <a href="https://github.com/P07awan/DBNexa/releases/latest"><strong>Download the latest release</strong></a>
+  <a href="https://github.com/P07awan/DBNexa/releases/latest"><strong>Download the latest release</strong></a> · <a href="https://dbnexa.netlify.app">Website</a>
 </p>
 
 ---
